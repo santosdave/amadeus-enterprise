@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * FrequentTraveller
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Retrieve
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FrequentTraveller extends LoadParamsFromArray
 {

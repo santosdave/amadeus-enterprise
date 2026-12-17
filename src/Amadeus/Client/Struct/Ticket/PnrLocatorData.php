@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket;
  * PnrLocatorData
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PnrLocatorData
 {

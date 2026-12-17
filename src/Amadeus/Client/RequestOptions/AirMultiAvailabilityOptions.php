@@ -12,7 +12,7 @@ namespace Amadeus\Client\RequestOptions;
  * Air_MultiAvailability Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AirMultiAvailabilityOptions extends Base
 {

@@ -56,7 +56,7 @@ use Amadeus\Client\Struct\DocRefund\UpdateRefund\UserIdentification;
  * DocRefund_UpdateRefund request structure
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class UpdateRefund extends BaseWsMessage
 {

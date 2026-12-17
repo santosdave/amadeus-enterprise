@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\HeaderV4;
  * UserId
  *
  * @package Amadeus\Client\Struct\HeaderV4
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class UserId
 {

@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Offer;
  * HandlerConfirmAirOffer
  *
  * @package Amadeus\Client\ResponseHandler\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerConfirmAirOffer extends HandlerCreateOffer {}

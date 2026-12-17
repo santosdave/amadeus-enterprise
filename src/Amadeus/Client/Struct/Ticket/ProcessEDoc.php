@@ -40,7 +40,7 @@ use Amadeus\Client\Struct\Ticket\ProcessEDoc\TextInfo;
  *
  * @package Amadeus\Client\Struct\Ticket\EDoc
  * @author Farah Hourani <farahhourani94@gmail.com>
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Farah Hourani <farahhourani94@gmail.com>
  */
 class ProcessEDoc extends BaseWsMessage
 {

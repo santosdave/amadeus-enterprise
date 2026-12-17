@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerDisplayHistory
  *
  * @package Amadeus\Client\ResponseHandler\PNR
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerDisplayHistory extends StandardResponseHandler
 {

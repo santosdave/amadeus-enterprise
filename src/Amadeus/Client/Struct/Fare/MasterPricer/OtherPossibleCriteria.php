@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Fare\MasterPricer\FFOtherCriteria;
  * OtherPossibleCriteria
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OtherPossibleCriteria
 {

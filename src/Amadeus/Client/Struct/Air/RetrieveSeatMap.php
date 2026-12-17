@@ -26,7 +26,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * RetrieveSeatMap
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RetrieveSeatMap extends BaseWsMessage
 {

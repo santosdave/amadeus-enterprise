@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Info;
  * LanguageDetails
  *
  * @package Amadeus\Client\Struct\Info
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class LanguageDetails
 {

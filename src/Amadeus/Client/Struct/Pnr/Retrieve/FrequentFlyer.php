@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\Pnr\Retrieve\FrequentTraveller as FrequentTrav
  * FrequentFlyer
  *
  * @package Amadeus\Client\Struct\Pnr\Retrieve
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FrequentFlyer
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Passenger
  *
  * @package Amadeus\Client\RequestOptions\Fare\InformativePricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Passenger extends LoadParamsFromArray
 {

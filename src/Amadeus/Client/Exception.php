@@ -27,6 +27,6 @@ namespace Amadeus\Client;
  * Exception class specific for this library
  *
  * @package Amadeus\Client
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Exception extends \Exception {}

@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * TicketGroup
  *
  * @package Amadeus\Client\Struct\DocRefund\UpdateRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketGroup extends WsMessageUtility
 {

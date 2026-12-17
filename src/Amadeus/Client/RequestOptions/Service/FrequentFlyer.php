@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * FrequentFlyer
  *
  * @package Amadeus\Client\RequestOptions\Service
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FrequentFlyer extends LoadParamsFromArray
 {

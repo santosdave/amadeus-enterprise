@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Form of Payment Group Request Options
  *
  * @package Amadeus\Client\RequestOptions\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Group extends LoadParamsFromArray
 {

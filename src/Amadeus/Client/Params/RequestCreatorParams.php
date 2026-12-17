@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * RequestCreatorParams
  *
  * @package Amadeus\Client\Params
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RequestCreatorParams extends LoadParamsFromArray
 {

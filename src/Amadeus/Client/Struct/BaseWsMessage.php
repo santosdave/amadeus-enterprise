@@ -27,6 +27,6 @@ namespace Amadeus\Client\Struct;
  * BaseWsMessage Base Web Service message class
  *
  * @package Amadeus\Client\Struct
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class BaseWsMessage extends WsMessageUtility {}

@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * Command_Cryptic message structure
  *
  * @package Amadeus\Client\Struct\Command
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class Cryptic extends BaseWsMessage
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * FareBasis - Pricing options when pricing by fare basis (pricing type 'FBA')
  *
  * @package Amadeus\Client\RequestOptions\Fare
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class FareBasis extends LoadParamsFromArray
 {

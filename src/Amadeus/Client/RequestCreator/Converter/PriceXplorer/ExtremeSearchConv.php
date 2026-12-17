@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * PriceXplorer_ExtremeSearch Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\PriceXplorer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ExtremeSearchConv extends BaseConverter
 {

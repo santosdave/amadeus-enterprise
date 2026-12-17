@@ -33,7 +33,7 @@ use Amadeus\Client\Struct\Ticket\DisplayTST\ScrollingInformation;
  * DisplayTST
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayTST extends BaseWsMessage
 {

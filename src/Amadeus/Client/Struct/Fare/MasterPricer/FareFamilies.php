@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\Fare\MPFareFamily;
  * FareFamilies
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FareFamilies
 {

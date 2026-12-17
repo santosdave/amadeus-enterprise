@@ -29,6 +29,6 @@ use Amadeus\Client\Struct\Pnr\AddMultiElements\OriginDestination as AddMultiElem
  * OriginDestinationDetails
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class OriginDestinationDetails extends AddMultiElementsOriginDestination {}

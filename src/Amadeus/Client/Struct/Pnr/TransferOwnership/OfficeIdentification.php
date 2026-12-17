@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\TransferOwnership;
  * OfficeIdentification
  *
  * @package Amadeus\Client\Struct\Pnr\TransferOwnership
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OfficeIdentification
 {

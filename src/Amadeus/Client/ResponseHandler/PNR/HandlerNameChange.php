@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerNameChange
  *
  * @package Amadeus\Client\ResponseHandler\PNR
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerNameChange extends StandardResponseHandler
 {

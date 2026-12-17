@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerIssueCombined
  *
  * @package Amadeus\Client\ResponseHandler\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerIssueCombined extends StandardResponseHandler
 {

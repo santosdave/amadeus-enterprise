@@ -1,0 +1,11 @@
+amadeus-enterprise
+Copyright 2024-2026 Wycliffe Odhiambo
+
+This product is a fork of amadeus-ws-client
+(https://github.com/amabnl/amadeus-ws-client),
+Copyright 2015 Amadeus Benelux NV and contributors,
+created by Dieter Devlieghere and licensed under the Apache License, Version 2.0.
+
+The fork adds NDC Travel_* messages (OrderChange, SeatAvailability, ServiceList),
+Ticket_RebookAndRepricePNR, Fare_RepriceOBFees and Ticket_UpdateTSTFromOBPricing,
+and keeps the upstream copyright and licence notices in every retained file.

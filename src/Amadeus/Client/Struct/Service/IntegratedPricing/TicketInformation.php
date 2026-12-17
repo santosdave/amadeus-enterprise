@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Service\IntegratedPricing;
  * TicketInformation
  *
  * @package Amadeus\Client\Struct\Service\IntegratedPricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketInformation
 {

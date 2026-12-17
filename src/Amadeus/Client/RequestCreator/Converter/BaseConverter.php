@@ -29,7 +29,7 @@ use Amadeus\Client\Params\RequestCreatorParams;
  * BaseConverter
  *
  * @package Amadeus\Client\RequestCreator\Converter
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 abstract class BaseConverter implements ConvertInterface
 {

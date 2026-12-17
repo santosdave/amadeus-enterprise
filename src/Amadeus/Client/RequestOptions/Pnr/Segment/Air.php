@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Pnr\Segment;
  * PNR Air Segment
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Segment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Air extends Segment
 {

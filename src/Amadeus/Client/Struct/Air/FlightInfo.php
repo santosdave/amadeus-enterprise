@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * FlightInfo
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FlightInfo extends BaseWsMessage
 {

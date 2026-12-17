@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * EnhancedPassengerGroup
  *
  * @package Amadeus\Client\Struct\Pnr\NameChange
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class EnhancedPassengerGroup extends WsMessageUtility
 {

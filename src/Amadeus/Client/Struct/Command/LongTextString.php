@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Command;
  * Structure for the longTextString message part for Command_* messages
  *
  * @package Amadeus\Client\Struct\Command
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class LongTextString
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\PointOfRef\Search;
  * PorFndQryParams
  *
  * @package Amadeus\Client\Struct\PointOfRef\Search
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PorFndQryParams
 {

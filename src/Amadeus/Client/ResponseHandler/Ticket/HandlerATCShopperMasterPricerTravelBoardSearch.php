@@ -29,6 +29,6 @@ use Amadeus\Client\ResponseHandler\Fare\HandlerMasterPricerTravelBoardSearch;
  * HandlerATCShopperMasterPricerTravelBoardSearch
  *
  * @package Amadeus\Client\ResponseHandler\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerATCShopperMasterPricerTravelBoardSearch extends HandlerMasterPricerTravelBoardSearch {}

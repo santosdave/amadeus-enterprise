@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\HeaderV4\TransactionFlowLink;
  * Consumer
  *
  * @package Amadeus\Client\Struct\HeaderV4\TransactionFlowLink
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Consumer
 {

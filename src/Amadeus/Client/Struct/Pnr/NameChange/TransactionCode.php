@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\NameChange;
  * TransactionCode
  *
  * @package Amadeus\Client\Struct\Pnr\NameChange
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TransactionCode
 {

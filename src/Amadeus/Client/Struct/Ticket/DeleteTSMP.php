@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\Ticket\DeleteTSMP\ReferenceDetails;
  * DeleteTSMP
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DeleteTSMP extends BaseWsMessage
 {

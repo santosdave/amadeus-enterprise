@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Queue_MoveItem Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MoveItemConv extends BaseConverter
 {

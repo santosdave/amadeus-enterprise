@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Fare\InformativePricing\Passenger;
  * PassengersGroup
  *
  * @package Amadeus\Client\Struct\Fare\InformativePricing13
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PassengersGroup
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fop\CreateFormOfPayment;
  * StatusInformation
  *
  * @package Amadeus\Client\Struct\Fop\CreateFormOfPayment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class StatusInformation
 {

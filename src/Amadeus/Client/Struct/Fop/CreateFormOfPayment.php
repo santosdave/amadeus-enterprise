@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\Fop\CreateFormOfPayment\FopGroup14;
  * FOP_CreateFormOfPayment message structure version 15 and up
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CreateFormOfPayment extends BaseWsMessage
 {

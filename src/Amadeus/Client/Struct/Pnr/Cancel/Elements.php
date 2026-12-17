@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\Cancel;
  * Elements
  *
  * @package Amadeus\Client\Struct\Pnr\Cancel
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Elements
 {

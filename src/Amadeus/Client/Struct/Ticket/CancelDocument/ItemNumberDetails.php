@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\CancelDocument;
  * ItemNumberDetails
  *
  * @package Amadeus\Client\Struct\Ticket\CancelDocument
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ItemNumberDetails
 {

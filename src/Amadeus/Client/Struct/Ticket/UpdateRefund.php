@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\Ticket\UpdateRefund\ContractBundle;
  * UpdateRefund request structure
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Vladimir Kikot <shoxyoyo@gmail.com>
  */
 class UpdateRefund extends BaseWsMessage
 {

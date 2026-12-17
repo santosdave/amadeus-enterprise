@@ -32,7 +32,8 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * Structure class for the RetrievalFacts message part for PNR_Retrieve messages
  *
  * @package Amadeus\Client\Struct\Pnr\Retrieve
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class RetrievalFacts extends WsMessageUtility
 {

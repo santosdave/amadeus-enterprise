@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * CarLocationInfo
  *
  * @package Amadeus\Client\RequestOptions\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CarLocationInfo extends LoadParamsFromArray
 {

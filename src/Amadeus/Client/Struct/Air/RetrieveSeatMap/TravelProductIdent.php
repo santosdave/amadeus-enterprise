@@ -19,7 +19,7 @@ use Amadeus\Client\Struct\Air\PointDetails;
  * TravelProductIdent
  *
  * @package Amadeus\Client\Struct\Air\RetrieveSeatMap
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TravelProductIdent
 {

@@ -27,7 +27,8 @@ namespace Amadeus\Client\Struct\Air;
  * FlightDate
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class FlightDate
 {

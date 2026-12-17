@@ -27,6 +27,6 @@ namespace Amadeus\Client\Struct\Ticket\ProcessEDoc;
  * PricingInfo
  *
  * @package Amadeus\Client\Struct\Ticket\ProcessEDoc
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PricingInfo {}

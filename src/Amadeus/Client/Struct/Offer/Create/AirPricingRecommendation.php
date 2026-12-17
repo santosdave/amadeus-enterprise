@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\Offer\PaxReference;
  * AirPricingRecommendation
  *
  * @package Amadeus\Client\Struct\Offer\Create
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AirPricingRecommendation
 {

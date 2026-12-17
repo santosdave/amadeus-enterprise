@@ -30,6 +30,6 @@ use Amadeus\Client\RequestOptions\Fare\PricePnr\FareBasis;
  *
  * @deprecated Use Amadeus\Client\RequestOptions\Fare\PricePnr\FareBasis instead.
  * @package Amadeus\Client\RequestOptions\Fare
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class PricePnrBcFareBasis extends FareBasis {}

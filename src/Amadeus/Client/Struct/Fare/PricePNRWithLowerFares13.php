@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\FarePricePnrWithLowerFaresOptions;
  * PricePNRWithLowerFares13
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PricePNRWithLowerFares13 extends PricePNRWithBookingClass13
 {

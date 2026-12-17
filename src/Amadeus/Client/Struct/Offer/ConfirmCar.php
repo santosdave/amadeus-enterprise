@@ -37,7 +37,7 @@ use Amadeus\Client\Struct\Pnr\Retrieve\ReservationOrProfileIdentifier;
  * Offer_ConfirmCarOffer
  *
  * @package Amadeus\Client\Struct\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConfirmCar extends BaseWsMessage
 {

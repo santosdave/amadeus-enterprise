@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Ticket;
  * HandlerDeleteTST
  *
  * @package Amadeus\Client\ResponseHandler\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerDeleteTST extends HandlerCreateTSTFromPricing {}

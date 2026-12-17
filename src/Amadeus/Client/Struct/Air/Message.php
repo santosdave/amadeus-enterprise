@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Air;
  * Message
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class Message
 {

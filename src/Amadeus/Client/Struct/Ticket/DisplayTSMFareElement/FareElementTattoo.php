@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\DisplayTSMFareElement;
  * FareElementTattoo
  *
  * @package Amadeus\Client\Struct\Ticket\DisplayTSMFareElement
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FareElementTattoo
 {

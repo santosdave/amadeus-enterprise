@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Fare_GetFareRules Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FareGetFareRulesOptions extends Base
 {

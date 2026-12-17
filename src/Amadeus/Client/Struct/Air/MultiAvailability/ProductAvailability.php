@@ -12,7 +12,7 @@ namespace Amadeus\Client\Struct\Air\MultiAvailability;
  * ProductAvailability
  *
  * @package Amadeus\Client\Struct\Air\MultiAvailability
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ProductAvailability
 {

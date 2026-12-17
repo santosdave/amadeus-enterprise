@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerInformativeBestPricingWithoutPNR
  *
  * @package Amadeus\Client\ResponseHandler\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerInformativeBestPricingWithoutPNR extends StandardResponseHandler
 {

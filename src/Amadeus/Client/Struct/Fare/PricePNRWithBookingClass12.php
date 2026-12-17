@@ -46,7 +46,8 @@ use Amadeus\Client\Struct\OptionNotSupportedException;
  * Fare_PricePNRWithBookingClass v 12 and lower structure
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class PricePNRWithBookingClass12 extends BaseWsMessage
 {

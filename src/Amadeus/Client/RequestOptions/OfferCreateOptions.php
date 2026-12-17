@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Offer_Create Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OfferCreateOptions extends Base
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\HeaderV2;
  * Soap Header V2 Session header structure
  *
  * @package Amadeus\Client\Struct\HeaderV2
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Session
 {

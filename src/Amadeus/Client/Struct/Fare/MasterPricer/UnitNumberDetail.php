@@ -27,7 +27,8 @@ namespace Amadeus\Client\Struct\Fare\MasterPricer;
  * UnitNumberDetail
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class UnitNumberDetail
 {

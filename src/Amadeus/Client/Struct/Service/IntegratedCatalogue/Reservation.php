@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Service\IntegratedCatalogue;
  * Reservation
  *
  * @package Amadeus\Client\Struct\Service\IntegratedCatalogue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Reservation
 {

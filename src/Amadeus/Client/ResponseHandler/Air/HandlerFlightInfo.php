@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerFlightInfo
  *
  * @package Amadeus\Client\ResponseHandler\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerFlightInfo extends StandardResponseHandler
 {

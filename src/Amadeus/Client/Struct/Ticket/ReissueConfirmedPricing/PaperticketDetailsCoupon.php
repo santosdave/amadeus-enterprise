@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\ReissueConfirmedPricing;
  * PaperticketDetailsCoupon
  *
  * @package Amadeus\Client\Struct\Ticket\ReissueConfirmedPricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PaperticketDetailsCoupon
 {

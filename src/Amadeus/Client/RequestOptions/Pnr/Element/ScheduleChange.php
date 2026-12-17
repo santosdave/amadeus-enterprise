@@ -29,6 +29,6 @@ use Amadeus\Client\RequestOptions\Pnr\Element;
  * Schedule Change
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Element
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ScheduleChange extends Element {}

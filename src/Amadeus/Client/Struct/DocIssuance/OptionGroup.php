@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\DocIssuance\Option;
  * OptionGroup
  *
  * @package Amadeus\Client\Struct\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OptionGroup
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass;
  * PapercouponInfoLast
  *
  * @package Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PapercouponInfoLast
 {

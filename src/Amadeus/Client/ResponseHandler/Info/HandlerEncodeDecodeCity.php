@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * EncodeDecodeCity
  *
  * @package Amadeus\Client\ResponseHandler\Info
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerEncodeDecodeCity extends StandardResponseHandler
 {

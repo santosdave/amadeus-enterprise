@@ -27,6 +27,6 @@ namespace Amadeus\Client\Struct\Ticket\CheckEligibility;
  * FeeOption
  *
  * @package Amadeus\Client\Struct\Ticket\CheckEligibility
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FeeOption {}

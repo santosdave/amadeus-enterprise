@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Command;
  * MessageFunctionDetails
  *
  * @package Amadeus\Client\Struct\Command
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class MessageFunctionDetails
 {

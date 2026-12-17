@@ -27,7 +27,7 @@ namespace Amadeus\Client\Session\Handler;
  * Class Map for mapping PHP objects to WSDL objects.
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Classmap
 {

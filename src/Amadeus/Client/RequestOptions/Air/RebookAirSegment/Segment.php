@@ -27,6 +27,6 @@ namespace Amadeus\Client\RequestOptions\Air\RebookAirSegment;
  * Segment
  *
  * @package Amadeus\Client\RequestOptions\Air\RebookAirSegment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Segment extends \Amadeus\Client\RequestOptions\Air\SellFromRecommendation\Segment {}

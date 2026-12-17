@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * DocRefund_InitRefund Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DocRefundInitRefundOptions extends Base
 {

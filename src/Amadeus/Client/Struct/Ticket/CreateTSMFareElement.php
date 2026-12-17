@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\Ticket\DisplayTSMFareElement\FareElementTattoo;
  * Ticket_CreateTSMFareElement
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CreateTSMFareElement extends BaseWsMessage
 {

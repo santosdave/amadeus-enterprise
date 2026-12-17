@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Pnr\Segment;
  * Ghost segment - not yet implemented
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Segment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Ghost extends Segment
 {

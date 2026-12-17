@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Ticket;
  * HandlerUpdateRefund
  *
  * @package Amadeus\Client\ResponseHandler\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Vladimir Kikot <shoxyoyo@gmail.com>
  */
 class HandlerUpdateRefund extends HandlerInitRefund {}

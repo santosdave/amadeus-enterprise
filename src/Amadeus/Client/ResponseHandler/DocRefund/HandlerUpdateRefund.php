@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerUpdateRefund
  *
  * @package Amadeus\Client\ResponseHandler\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerUpdateRefund extends StandardResponseHandler
 {

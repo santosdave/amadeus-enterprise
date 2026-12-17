@@ -41,7 +41,7 @@ use Amadeus\Client\Struct\SalesReports\DisplayQueryReport\ValidatingCarrierDetai
  * DisplayQueryReport
  *
  * @package Amadeus\Client\Struct\SalesReports
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayQueryReport extends BaseWsMessage
 {

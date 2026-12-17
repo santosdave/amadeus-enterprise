@@ -1,5 +1,10 @@
 # amadeus-enterprise: PHP client for the Amadeus GDS SOAP Web Service interface
 
+[![Latest Version](https://img.shields.io/packagist/v/santosdave/amadeus-enterprise.svg)](https://packagist.org/packages/santosdave/amadeus-enterprise)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+
+> **Attribution.** This package is a fork of [amabnl/amadeus-ws-client](https://github.com/amabnl/amadeus-ws-client) by Dieter Devlieghere and contributors (Copyright 2015 Amadeus Benelux NV, Apache-2.0). The fork extends the NDC message set (`Travel_OrderChange`, `Travel_SeatAvailability`, `Travel_ServiceList`) and adds `Ticket_RebookAndRepricePNR`, `Fare_RepriceOBFees` and `Ticket_UpdateTSTFromOBPricing`. If you only need classic EDIFACT messages, the upstream library is actively maintained and is the safer choice. See [NOTICE](NOTICE) and [CHANGELOG.md](CHANGELOG.md).
+
 
 This client library provides access to the Amadeus GDS SOAP Web Service interface.
 
@@ -24,7 +29,7 @@ This library makes it a lot easier for developers to integrate content from the 
 
 # Requirements
 
-- PHP 5.4 or newer _(tested with 5.4 -> 7.3)_
+- PHP 7.4 or newer (see `composer.json`; PHP 8.1+ recommended)
 - SOAP, XSL and DOM extensions activated
 - A WSDL & authentication details from Amadeus _(SoapHeader 4 or SoapHeader 2)_
 
@@ -52,9 +57,7 @@ Once the client is installed, read the [About &amp; Get Started](docs/about-get-
 
 # Release history
 
-The current release is version 1.13.0.
-
-See the [Changelog](CHANGELOG.md).
+See [CHANGELOG.md](CHANGELOG.md) for the fork's releases (current: 3.2.0) and the [upstream changelog](https://github.com/amabnl/amadeus-ws-client/blob/master/CHANGELOG.md) for history before the fork.
 
 # Usage
 

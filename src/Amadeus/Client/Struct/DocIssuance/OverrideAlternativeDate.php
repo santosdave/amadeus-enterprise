@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\DocIssuance;
  * OverrideAlternativeDate
  *
  * @package Amadeus\Client\Struct\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OverrideAlternativeDate
 {

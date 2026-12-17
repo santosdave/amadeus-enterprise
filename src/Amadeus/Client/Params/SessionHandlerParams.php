@@ -30,7 +30,7 @@ use Psr\Log\LoggerInterface;
  * SessionHandlerParams contains all parameters for setting up the session handler
  *
  * @package Amadeus\Client\Params
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SessionHandlerParams
 {

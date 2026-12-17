@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Air\SellFromRecommendation\Segment as SegmentO
  * ItineraryInfo
  *
  * @package Amadeus\Client\Struct\Air\RebookAirSegment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ItineraryInfo
 {

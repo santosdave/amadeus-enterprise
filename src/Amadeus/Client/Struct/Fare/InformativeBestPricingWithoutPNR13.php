@@ -32,7 +32,8 @@ use Amadeus\Client\Struct\Fare\PricePnr13\PricingOptionKey;
  * InformativeBestPricingWithoutPNR13
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class InformativeBestPricingWithoutPNR13 extends InformativePricingWithoutPNR13
 {

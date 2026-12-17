@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\AirFlightInfoOptions;
  * GeneralFlightInfo
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class GeneralFlightInfo
 {

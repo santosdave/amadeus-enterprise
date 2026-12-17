@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * A single flight segment to sell.
  *
  * @package Amadeus\Client\RequestOptions\Air\SellFromRecommendation
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class Segment extends LoadParamsFromArray
 {

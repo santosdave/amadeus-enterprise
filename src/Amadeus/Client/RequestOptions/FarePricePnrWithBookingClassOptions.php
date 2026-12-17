@@ -38,7 +38,7 @@ use Amadeus\Client\RequestOptions\Fare\PricePnr\ZapOff;
  * Fare_PricePnrWithBookingClass Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FarePricePnrWithBookingClassOptions extends Base
 {

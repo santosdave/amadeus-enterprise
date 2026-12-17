@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Air\RetrieveSeatMap;
  * ConversionRateDetails
  *
  * @package Amadeus\Client\Struct\Air\RetrieveSeatMap
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConversionRateDetails
 {

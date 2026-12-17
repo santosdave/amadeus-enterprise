@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Ticket\SequenceRange;
  * Ticket_CancelDocument request options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketCancelDocumentOptions extends Base
 {

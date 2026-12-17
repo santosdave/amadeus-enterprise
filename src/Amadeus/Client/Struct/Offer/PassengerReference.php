@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Offer;
  * PassengerReference
  *
  * @package Amadeus\Client\Struct\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PassengerReference
 {

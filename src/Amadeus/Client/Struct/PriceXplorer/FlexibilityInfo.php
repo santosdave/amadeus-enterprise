@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\PriceXplorer;
  * Structure class for the FlexibilityInfo message part for PriceXplorer_* messages
  *
  * @package Amadeus\Client\Struct\PriceXplorer
- * @author  Wycliffe Dev <santosdave86@gmail.com>
+ * @author  Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FlexibilityInfo
 {

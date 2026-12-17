@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\Pnr\AddMultiElements\OriginDestination;
  * OriginDestinationDetails
  *
  * @package Amadeus\Client\Struct\Air\RebookAirSegment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OriginDestinationDetails
 {

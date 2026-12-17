@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Reference - For making passenger & segment association to a PNR segment or PNR element
  *
  * @package Amadeus\Client\RequestOptions\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Reference extends LoadParamsFromArray
 {

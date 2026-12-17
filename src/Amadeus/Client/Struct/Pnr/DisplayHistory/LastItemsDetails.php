@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\DisplayHistory;
  * LastItemsDetails
  *
  * @package Amadeus\Client\Struct\Pnr\DisplayHistory
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class LastItemsDetails
 {

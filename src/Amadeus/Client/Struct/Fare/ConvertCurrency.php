@@ -34,7 +34,7 @@ use Amadeus\Client\Struct\Fare\ConvertCurrency\SelectionDetails;
  * ConvertCurrency
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConvertCurrency extends BaseWsMessage
 {

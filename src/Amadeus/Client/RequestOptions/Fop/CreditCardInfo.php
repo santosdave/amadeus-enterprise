@@ -29,7 +29,8 @@ use Amadeus\Client\LoadParamsFromArray;
  * CreditCardInfo
  *
  * @package Amadeus\Client\RequestOptions\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class CreditCardInfo extends LoadParamsFromArray
 {

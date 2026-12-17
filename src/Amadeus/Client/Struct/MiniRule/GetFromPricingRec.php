@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * GetFromPricingRec
  *
  * @package Amadeus\Client\Struct\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class GetFromPricingRec extends BaseWsMessage
 {

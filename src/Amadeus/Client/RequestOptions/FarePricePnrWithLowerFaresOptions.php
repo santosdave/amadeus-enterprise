@@ -27,6 +27,6 @@ namespace Amadeus\Client\RequestOptions;
  * Fare_PricePnrWithLowerFares Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FarePricePnrWithLowerFaresOptions extends FarePricePnrWithBookingClassOptions {}

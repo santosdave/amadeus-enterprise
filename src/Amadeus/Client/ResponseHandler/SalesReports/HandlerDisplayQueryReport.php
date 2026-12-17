@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerDisplayQueryReport
  *
  * @package Amadeus\Client\ResponseHandler\SalesReports
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerDisplayQueryReport extends StandardResponseHandler
 {

@@ -29,6 +29,6 @@ use Amadeus\Client\Struct\Air\RelatedproductInformation;
  * RelatedFlightInfo
  *
  * @package Amadeus\Client\Struct\Air\RebookAirSegment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RelatedFlightInfo extends RelatedproductInformation {}

@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\Ticket\ReissueConfirmedPricing\TicketInfo;
  * Ticket_ReissueConfirmedPricing request structure
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ReissueConfirmedPricing extends BaseWsMessage
 {

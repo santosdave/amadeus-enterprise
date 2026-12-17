@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\AddMultiElements;
  * PnrActions - Structure class for the pnrActions message part for PNR_AddMultiElements messages
  *
  * @package Amadeus\Client\Struct\Pnr\AddMultiElements
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PnrActions
 {

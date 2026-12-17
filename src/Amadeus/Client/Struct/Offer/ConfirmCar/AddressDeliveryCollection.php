@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Offer\CarLocationInfo;
  * AddressDeliveryCollection
  *
  * @package Amadeus\Client\Struct\Offer\ConfirmCar
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AddressDeliveryCollection
 {

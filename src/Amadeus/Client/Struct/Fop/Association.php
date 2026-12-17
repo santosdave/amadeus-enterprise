@@ -27,6 +27,6 @@ namespace Amadeus\Client\Struct\Fop;
  * Association
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Association {}

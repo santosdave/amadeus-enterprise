@@ -33,7 +33,7 @@ use Amadeus\Client\Struct\InvalidArgumentException;
  * AirAuxItinerary
  *
  * @package Amadeus\Client\Struct\Pnr\AddMultiElements
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AirAuxItinerary
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fare\MasterPricer;
  * CustomerReferences
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CustomerReferences extends \Amadeus\Client\Struct\Air\MultiAvailability\CustomerReferences
 {

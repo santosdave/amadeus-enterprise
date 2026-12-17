@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Fop\Group;
  * Fop_CreateFormOfPayment Request options.
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FopCreateFopOptions extends Base
 {

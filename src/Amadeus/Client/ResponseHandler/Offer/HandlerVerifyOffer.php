@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Offer;
  * HandlerVerifyOffer
  *
  * @package Amadeus\Client\ResponseHandler\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerVerifyOffer extends HandlerCreateOffer {}

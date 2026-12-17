@@ -31,7 +31,7 @@ use Amadeus\Client\Util\SomewhatRandomGenerator;
  * HandlerFactory generates the correct Session Handler based on the incoming params.
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerFactory
 {

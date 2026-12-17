@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fare;
  * MessageFunctionDetails
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MessageFunctionDetails
 {

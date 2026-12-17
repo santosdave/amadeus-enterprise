@@ -33,7 +33,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * Unknown response for Command_Cryptic because you need to analyse the cryptic response yourself
  *
  * @package Amadeus\Client\ResponseHandler\Command
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerCryptic extends StandardResponseHandler
 {

@@ -39,7 +39,7 @@ use Amadeus\Client\Struct;
  * - What message version is active in the current WSDL?
  *
  * @package Amadeus\Client\RequestCreator
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Base implements RequestCreatorInterface
 {

@@ -35,7 +35,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * accordingly.
  *
  * @package Amadeus\Client\ResponseHandler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Base implements ResponseHandlerInterface
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\RetrieveAndDisplay;
  * StatusDetails
  *
  * @package Amadeus\Client\Struct\Pnr\RetrieveAndDisplay
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class StatusDetails
 {

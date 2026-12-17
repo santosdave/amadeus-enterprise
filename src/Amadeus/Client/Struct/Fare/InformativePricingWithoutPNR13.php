@@ -37,7 +37,7 @@ use Amadeus\Client\Struct\Fare\PricePnr13\PricingOptionGroup;
  * InformativePricingWithoutPNR
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class InformativePricingWithoutPNR13 extends BaseWsMessage
 {

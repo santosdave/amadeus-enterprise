@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\Pnr\AddMultiElements\ProductDetails;
  * ProductInformation
  *
  * @package Amadeus\Client\Struct\Pnr\Retrieve
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ProductInformation
 {

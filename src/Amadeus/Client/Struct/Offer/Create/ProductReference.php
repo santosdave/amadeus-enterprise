@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Offer\ProductReference as ProdRefOptions;
  * ProductReference
  *
  * @package Amadeus\Client\Struct\Offer\Create
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ProductReference
 {

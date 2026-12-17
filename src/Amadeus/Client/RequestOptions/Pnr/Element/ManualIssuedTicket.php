@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Pnr\Element;
  * ManualIssuedTicket
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Element
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ManualIssuedTicket extends Element
 {

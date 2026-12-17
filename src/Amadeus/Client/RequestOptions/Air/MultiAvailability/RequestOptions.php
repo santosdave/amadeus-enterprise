@@ -14,7 +14,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * RequestOptions
  *
  * @package Amadeus\Client\RequestOptions\Air\MultiAvailability
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RequestOptions extends LoadParamsFromArray
 {

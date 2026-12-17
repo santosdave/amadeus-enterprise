@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\CheckEligibility;
  * TicketRequestedSegments
  *
  * @package Amadeus\Client\Struct\Ticket\CheckEligibility
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketRequestedSegments
 {

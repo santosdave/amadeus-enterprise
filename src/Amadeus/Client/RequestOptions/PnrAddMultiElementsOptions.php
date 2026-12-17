@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Pnr_AddMultiElements Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PnrAddMultiElementsOptions extends PnrAddMultiElementsBase
 {

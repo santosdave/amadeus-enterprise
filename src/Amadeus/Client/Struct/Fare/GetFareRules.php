@@ -37,7 +37,7 @@ use Amadeus\Client\Struct\Fare\GetFareRules\TripDescription;
  * Fare_GetFareRules request structure
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class GetFareRules extends BaseWsMessage
 {

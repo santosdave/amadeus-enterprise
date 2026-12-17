@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Air\MultiAvailability;
  * OptionInfo16
  *
  * @package Amadeus\Client\Struct\Air\MultiAvailability
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class OptionInfo16
 {

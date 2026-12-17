@@ -34,7 +34,7 @@ use Amadeus\Client\Struct\DocRefund\UpdateRefund\RefundedItinerary;
  * ProcessRefund
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ProcessRefund extends BaseWsMessage
 {

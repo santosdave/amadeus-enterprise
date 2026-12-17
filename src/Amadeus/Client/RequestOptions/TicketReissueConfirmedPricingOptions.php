@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Ticket_ReissueConfirmedPricing Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketReissueConfirmedPricingOptions extends Base
 {

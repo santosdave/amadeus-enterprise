@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Sequence Number Range
  *
  * @package Amadeus\Client\RequestOptions\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SequenceRange extends LoadParamsFromArray
 {

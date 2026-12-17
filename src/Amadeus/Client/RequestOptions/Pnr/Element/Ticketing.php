@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\Queue;
  * Ticketing element
  *
  * @package Amadeus\Client\RequestOptions\Pnr\Element
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Ticketing extends Element
 {

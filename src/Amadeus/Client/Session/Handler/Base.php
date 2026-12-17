@@ -40,7 +40,8 @@ use Psr\Log\NullLogger;
  * - decide if a separate authentication message is needed and if so, send it
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 abstract class Base implements HandlerInterface, LoggerAwareInterface
 {

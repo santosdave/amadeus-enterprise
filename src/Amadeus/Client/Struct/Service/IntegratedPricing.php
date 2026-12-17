@@ -44,7 +44,8 @@ use Amadeus\Client\Struct\Service\IntegratedPricing\PricingOption;
  * Service_IntegratedPricing request structure
  *
  * @package Amadeus\Client\Struct\Service
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class IntegratedPricing extends BasePricingMessage
 {

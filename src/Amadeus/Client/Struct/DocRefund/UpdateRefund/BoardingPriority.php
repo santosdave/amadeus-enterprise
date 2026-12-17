@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\DocRefund\UpdateRefund;
  * BoardingPriority
  *
  * @package Amadeus\Client\Struct\DocRefund\UpdateRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class BoardingPriority
 {

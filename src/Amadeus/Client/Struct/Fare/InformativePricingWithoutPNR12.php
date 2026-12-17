@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * InformativePricingWithoutPNR12
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class InformativePricingWithoutPNR12 extends BaseWsMessage
 {

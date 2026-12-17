@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * Structure class for representing the Queue_PlacePnr request message
  *
  * @package Amadeus\Client\Struct\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PlacePnr extends BaseWsMessage
 {

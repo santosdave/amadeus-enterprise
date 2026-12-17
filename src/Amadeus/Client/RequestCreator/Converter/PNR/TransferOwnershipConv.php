@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * PNR_TransferOwnership Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\PNR
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TransferOwnershipConv extends BaseConverter
 {

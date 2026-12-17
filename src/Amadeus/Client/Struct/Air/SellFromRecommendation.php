@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * SellFromRecommendation
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class SellFromRecommendation extends BaseWsMessage
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass\CouponInformation;
  * PaperInformation
  *
  * @package Amadeus\Client\Struct\Ticket\ReissueConfirmedPricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PaperInformation
 {

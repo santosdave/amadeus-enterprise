@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Fare;
  * HandlerMasterPricerExpertSearch
  *
  * @package Amadeus\Client\ResponseHandler\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerMasterPricerExpertSearch extends HandlerMasterPricerTravelBoardSearch {}

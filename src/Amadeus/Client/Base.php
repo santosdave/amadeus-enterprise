@@ -36,7 +36,7 @@ use Amadeus\Client\ResponseHandler\Base as ResponseHandlerBase;
  * Responsible for loading constructor params etc.
  *
  * @package Amadeus\Client
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Base
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Info_EncodeDecodeCity Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class InfoEncodeDecodeCityOptions extends Base
 {

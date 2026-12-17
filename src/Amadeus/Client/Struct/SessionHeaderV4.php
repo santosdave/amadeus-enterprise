@@ -28,7 +28,7 @@ namespace Amadeus\Client\Struct;
  *
  * @todo to implement in Amadeus\Client\Session\Handler\SoapHeader4::createSoapHeaders
  * @package Amadeus\Client\Struct
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SessionHeaderV4
 {

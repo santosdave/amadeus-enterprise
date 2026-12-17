@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * DocRefund_InitRefund request structure
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class InitRefund extends BaseWsMessage
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\DocIssuance;
  * AttributeDetails
  *
  * @package Amadeus\Client\Struct\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AttributeDetails
 {

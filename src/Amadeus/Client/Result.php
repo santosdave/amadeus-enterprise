@@ -30,7 +30,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * Result object to encapsulate the Web Services response to library users.
  *
  * @package Amadeus\Client
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Result
 {

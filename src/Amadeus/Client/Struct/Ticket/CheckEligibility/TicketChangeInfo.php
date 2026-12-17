@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Ticket\ReqSegOptions;
  * TicketChangeInfo
  *
  * @package Amadeus\Client\Struct\Ticket\CheckEligibility
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketChangeInfo
 {

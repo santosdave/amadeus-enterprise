@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * FlightInfo
  *
  * @package Amadeus\Client\RequestOptions\Air\RetrieveSeatMap
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FlightInfo extends LoadParamsFromArray
 {

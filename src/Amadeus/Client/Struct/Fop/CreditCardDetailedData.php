@@ -30,7 +30,8 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * CreditCardDetailedData
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class CreditCardDetailedData extends WsMessageUtility
 {

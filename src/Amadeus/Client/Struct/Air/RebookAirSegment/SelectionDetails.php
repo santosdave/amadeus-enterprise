@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Air\RebookAirSegment;
  * SelectionDetails
  *
  * @package Amadeus\Client\Struct\Air\RebookAirSegment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SelectionDetails
 {

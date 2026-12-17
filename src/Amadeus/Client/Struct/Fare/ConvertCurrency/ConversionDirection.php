@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fare\ConvertCurrency;
  * ConversionDirection
  *
  * @package Amadeus\Client\Struct\Fare\ConvertCurrency
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConversionDirection
 {

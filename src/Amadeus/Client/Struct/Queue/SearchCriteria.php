@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Queue\SearchCriteriaOpt;
  * Class SearchCriteria
  *
  * @package Amadeus\Client\Struct\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SearchCriteria
 {

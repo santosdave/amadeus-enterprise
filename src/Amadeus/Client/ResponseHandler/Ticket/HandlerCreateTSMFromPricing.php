@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Ticket;
  * HandlerCreateTSMFromPricing
  *
  * @package Amadeus\Client\ResponseHandler\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerCreateTSMFromPricing extends HandlerCreateTSTFromPricing {}

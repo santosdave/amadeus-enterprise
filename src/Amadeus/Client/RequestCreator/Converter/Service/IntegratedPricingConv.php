@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Service_IntegratedPricing Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Service
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class IntegratedPricingConv extends BaseConverter
 {

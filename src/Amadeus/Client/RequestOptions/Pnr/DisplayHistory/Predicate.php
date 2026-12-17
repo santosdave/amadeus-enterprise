@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Predicate
  *
  * @package Amadeus\Client\RequestOptions\Pnr\DisplayHistory
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Predicate extends LoadParamsFromArray
 {

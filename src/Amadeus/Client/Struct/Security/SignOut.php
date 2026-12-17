@@ -29,6 +29,6 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * SignOut
  *
  * @package Amadeus\Client\Struct\Security
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SignOut extends BaseWsMessage {}

@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Fare_ConvertCurrency Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConvertCurrencyConv extends BaseConverter
 {

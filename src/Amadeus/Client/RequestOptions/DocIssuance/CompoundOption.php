@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Compound Options
  *
  * @package Amadeus\Client\RequestOptions\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CompoundOption extends LoadParamsFromArray
 {

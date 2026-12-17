@@ -33,6 +33,6 @@ use Amadeus\Client\Exception;
  * For example: enable stateless messages on a legacy soap header WSAP
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class UnsupportedOperationException extends Exception {}

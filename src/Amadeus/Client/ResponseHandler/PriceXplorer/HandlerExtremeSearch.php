@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerExtremeSearch
  *
  * @package Amadeus\Client\ResponseHandler\PriceXplorer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerExtremeSearch extends StandardResponseHandler
 {

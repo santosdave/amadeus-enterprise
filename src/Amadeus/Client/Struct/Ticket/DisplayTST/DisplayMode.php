@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Ticket\AttributeDetails;
  * DisplayMode
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayMode
 {

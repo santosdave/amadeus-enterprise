@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\NameChange;
  * Reference
  *
  * @package Amadeus\Client\Struct\Pnr\NameChange
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Reference
 {

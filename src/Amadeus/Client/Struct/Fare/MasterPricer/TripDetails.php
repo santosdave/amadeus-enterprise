@@ -31,7 +31,7 @@ use Amadeus\Client\RequestOptions\Fare\MPTripDetails;
  * Amadeus currently not uses this node, but may be used in future versions.
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TripDetails
 {

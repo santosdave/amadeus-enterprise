@@ -29,6 +29,6 @@ namespace Amadeus\Client;
  * If you would call such a message anyway, you'd get the error "No agreement on destination".
  *
  * @package Amadeus\Client
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
  */
 class InvalidMessageException extends Exception {}

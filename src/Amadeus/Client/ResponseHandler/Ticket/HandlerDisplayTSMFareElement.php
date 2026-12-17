@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerDisplayTSMFareElement
  *
  * @package Amadeus\Client\ResponseHandler\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerDisplayTSMFareElement extends StandardResponseHandler
 {

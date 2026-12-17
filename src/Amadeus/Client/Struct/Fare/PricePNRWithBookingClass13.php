@@ -58,7 +58,8 @@ use Amadeus\Client\Struct\Fare\PricePnr13\TaxInformation;
  * Fare_PricePNRWithBookingClass v 13 and higher structure
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe <santosdave86@gmail.com>
+ * @author dieter <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class PricePNRWithBookingClass13 extends BasePricingMessage
 {

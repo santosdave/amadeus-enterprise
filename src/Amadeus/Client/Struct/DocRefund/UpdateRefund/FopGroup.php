@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\DocRefund\FopOpt;
  * FopGroup
  *
  * @package Amadeus\Client\Struct\DocRefund\UpdateRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FopGroup
 {

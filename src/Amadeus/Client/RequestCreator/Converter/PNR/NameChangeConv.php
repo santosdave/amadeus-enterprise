@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * NameChangeOpt
  *
  * @package Amadeus\Client\RequestCreator\Converter\PNR
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class NameChangeConv extends BaseConverter
 {

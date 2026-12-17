@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\Pnr\NameChange\TransactionCode;
  * PNR_NameChange Request stucture
  *
  * @package Amadeus\Client\Struct\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class NameChange extends BaseWsMessage
 {

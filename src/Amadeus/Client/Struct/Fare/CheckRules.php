@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * CheckRules
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CheckRules extends BaseWsMessage
 {

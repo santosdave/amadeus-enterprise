@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * SearchCriteriaOpt
  *
  * @package Amadeus\Client\RequestOptions\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SearchCriteriaOpt extends LoadParamsFromArray
 {

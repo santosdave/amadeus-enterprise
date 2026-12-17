@@ -27,7 +27,7 @@ namespace Amadeus\Client\Result;
  * NotOk
  *
  * @package Amadeus\Client\Result
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class NotOk
 {

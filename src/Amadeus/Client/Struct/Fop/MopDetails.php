@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fop;
  * MopDetails
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MopDetails
 {

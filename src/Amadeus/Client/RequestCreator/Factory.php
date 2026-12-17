@@ -29,7 +29,7 @@ use Amadeus\Client\Params\RequestCreatorParams;
  * Request Creator Factory
  *
  * @package Amadeus\Client\RequestCreator
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Factory
 {

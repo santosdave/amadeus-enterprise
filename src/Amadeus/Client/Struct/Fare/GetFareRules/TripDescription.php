@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * TripDescription
  *
  * @package Amadeus\Client\Struct\Fare\GetFareRules
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TripDescription extends WsMessageUtility
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\DocRefund;
  * TicketNumberGroup
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketNumberGroup
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Pnr\Element\FrequentFlyer;
  * FrequentTravellerData
  *
  * @package Amadeus\Client\Struct\Pnr\AddMultiElements
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FrequentTravellerData
 {

@@ -32,7 +32,8 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * PaymentModule
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class PaymentModule extends WsMessageUtility
 {

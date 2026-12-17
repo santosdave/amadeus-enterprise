@@ -32,7 +32,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerCreateFormOfPayment
  *
  * @package Amadeus\Client\ResponseHandler\FOP
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerCreateFormOfPayment extends StandardResponseHandler
 {

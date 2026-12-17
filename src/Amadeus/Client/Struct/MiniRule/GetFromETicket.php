@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * MiniRule_GetFromETicket request structure
  *
  * @package Amadeus\Client\Struct\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class GetFromETicket extends BaseWsMessage
 {

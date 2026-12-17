@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Queue;
  * HandlerPlacePNR
  *
  * @package Amadeus\Client\ResponseHandler\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerPlacePNR extends HandlerList {}

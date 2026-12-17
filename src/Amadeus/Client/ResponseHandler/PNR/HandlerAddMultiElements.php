@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\PNR;
  * HandlerAddMultiElements
  *
  * @package Amadeus\Client\ResponseHandler\PNR
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerAddMultiElements extends HandlerRetrieve {}

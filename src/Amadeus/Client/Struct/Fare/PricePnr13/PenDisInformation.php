@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\Fare\PricePnr\ZapOff;
  * PenDisInformation
  *
  * @package Amadeus\Client\Struct\Fare\PricePnr13
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PenDisInformation
 {

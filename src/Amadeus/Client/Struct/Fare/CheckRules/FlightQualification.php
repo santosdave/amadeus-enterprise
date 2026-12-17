@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * FlightQualificationForRules
  *
  * @package Amadeus\Client\Struct\Fare\CheckRules
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FlightQualification extends WsMessageUtility
 {

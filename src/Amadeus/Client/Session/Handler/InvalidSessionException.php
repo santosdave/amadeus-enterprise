@@ -31,6 +31,6 @@ use Amadeus\Client\Exception;
  * Exception thrown if there is no valid session when trying to send messages.
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class InvalidSessionException extends Exception {}

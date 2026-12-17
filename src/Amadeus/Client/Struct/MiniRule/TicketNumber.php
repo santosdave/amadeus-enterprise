@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\MiniRule;
  * TicketNumber
  *
  * @package Amadeus\Client\Struct\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketNumber
 {

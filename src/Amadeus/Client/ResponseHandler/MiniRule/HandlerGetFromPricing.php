@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\MiniRule;
  * HandlerGetFromPricing
  *
  * @package Amadeus\Client\ResponseHandler\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerGetFromPricing extends HandlerGetFromPricingRec {}

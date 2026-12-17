@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Air;
  * MultiAvailability version 16 and up
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MultiAvailability16 extends MultiAvailability
 {

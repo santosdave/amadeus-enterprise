@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerGetFromPricingRec
  *
  * @package Amadeus\Client\ResponseHandler\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerGetFromPricingRec extends StandardResponseHandler
 {

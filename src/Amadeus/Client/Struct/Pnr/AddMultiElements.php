@@ -50,7 +50,8 @@ use Amadeus\Client\Struct\Pnr\AddMultiElements\TravellerInfo;
  * Structure class for representing the PNR_AddMultiElements request message
  *
  * @package Amadeus\Client\Struct\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class AddMultiElements extends BaseWsMessage
 {

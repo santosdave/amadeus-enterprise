@@ -29,6 +29,6 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * DisplayFaresForCityPair
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayFaresForCityPair extends BaseWsMessage {}

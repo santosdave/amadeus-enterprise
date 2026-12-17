@@ -37,7 +37,8 @@ use Amadeus\Client\Struct\Fare\MasterPricer;
  * Also used for Fare_MasterPricerCalendar and Ticket_ATCShopperMasterPricerTravelBoardSearch
  *
  * @package Amadeus\Client\Struct\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class MasterPricerTravelBoardSearch extends BaseMasterPricerMessage
 {

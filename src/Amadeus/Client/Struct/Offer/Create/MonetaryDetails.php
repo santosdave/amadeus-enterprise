@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Offer\Create;
  * MonetaryDetails
  *
  * @package Amadeus\Client\Struct\Offer\Create
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MonetaryDetails
 {

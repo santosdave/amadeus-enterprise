@@ -29,6 +29,6 @@ use Amadeus\Client\Struct\SalesReports\DisplayQueryReport\DateTime;
  * DocIssuanceDateTime
  *
  * @package Amadeus\Client\Struct\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DocIssuanceDateTime extends DateTime {}

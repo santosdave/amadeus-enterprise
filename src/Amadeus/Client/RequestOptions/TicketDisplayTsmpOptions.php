@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Ticket_DisplayTSMP Request options.
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TicketDisplayTsmpOptions extends Base
 {

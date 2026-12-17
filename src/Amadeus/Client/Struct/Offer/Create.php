@@ -35,7 +35,7 @@ use Amadeus\Client\Struct\Offer\Create\TotalPrice;
  * Offer_CreateOffer request structure
  *
  * @package Amadeus\Client\Struct\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Create extends BaseWsMessage
 {

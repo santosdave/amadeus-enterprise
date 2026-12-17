@@ -34,7 +34,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * to the actual message structure.
  *
  * @package Amadeus\Client\RequestCreator\Converter
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 interface ConvertInterface
 {

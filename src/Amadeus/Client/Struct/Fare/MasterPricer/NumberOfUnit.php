@@ -29,7 +29,8 @@ use Amadeus\Client\RequestOptions\Fare\MasterPricer\MultiTicketWeights;
  * NumberOfUnit
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class NumberOfUnit
 {

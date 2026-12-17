@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * MasterPricer request date settings
  *
  * @package Amadeus\Client\RequestOptions\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MPDate extends LoadParamsFromArray
 {

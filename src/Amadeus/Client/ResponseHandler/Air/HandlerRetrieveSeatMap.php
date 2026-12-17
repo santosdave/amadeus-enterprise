@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * Utility class to get proper error messages from an Air_RetrieveSeatMapReply message
  *
  * @package Amadeus\Client\ResponseHandler\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerRetrieveSeatMap extends StandardResponseHandler
 {

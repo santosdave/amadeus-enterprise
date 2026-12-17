@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * FopExtension
  *
  * @package Amadeus\Client\Struct\Pnr\AddMultiElements
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FopExtension extends WsMessageUtility
 {

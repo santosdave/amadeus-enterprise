@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * PriceXplorer_ExtremeSearch Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PriceXplorerExtremeSearchOptions extends Base
 {

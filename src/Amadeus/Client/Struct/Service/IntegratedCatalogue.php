@@ -27,6 +27,6 @@ namespace Amadeus\Client\Struct\Service;
  * Service_IntegratedCatalogue request structure
  *
  * @package Amadeus\Client\Struct\Service
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class IntegratedCatalogue extends IntegratedPricing {}

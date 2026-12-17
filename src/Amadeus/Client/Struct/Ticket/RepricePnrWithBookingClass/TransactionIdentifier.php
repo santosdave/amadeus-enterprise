@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass;
  * TransactionIdentifier
  *
  * @package Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TransactionIdentifier
 {

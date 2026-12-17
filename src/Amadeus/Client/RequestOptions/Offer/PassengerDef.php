@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * PassengerDef
  *
  * @package Amadeus\Client\RequestOptions\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PassengerDef extends LoadParamsFromArray
 {

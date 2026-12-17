@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * CommissionOpt
  *
  * @package Amadeus\Client\RequestOptions\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CommissionOpt extends LoadParamsFromArray
 {

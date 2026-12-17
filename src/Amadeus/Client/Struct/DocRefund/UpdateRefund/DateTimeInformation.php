@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Fare\PricePnr13\DateTime;
  * DateTimeInformation
  *
  * @package Amadeus\Client\Struct\DocRefund\UpdateRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DateTimeInformation
 {

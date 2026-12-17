@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * PNR_* base request constants
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PnrBase extends Base
 {

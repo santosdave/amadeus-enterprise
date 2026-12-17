@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fare\GetFareRules;
  * DateAndTimeDetails
  *
  * @package Amadeus\Client\Struct\Fare\GetFareRules
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DateAndTimeDetails
 {

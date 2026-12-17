@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerSearch
  *
  * @package Amadeus\Client\ResponseHandler\PointOfRef
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerSearch extends StandardResponseHandler
 {

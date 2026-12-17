@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Segment
  *
  * @package Amadeus\Client\RequestOptions\Fare\InformativePricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Segment extends LoadParamsFromArray
 {

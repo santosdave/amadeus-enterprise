@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * Air_RebookAirSegment request structure
  *
  * @package Amadeus\Client\Struct\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RebookAirSegment extends BaseWsMessage
 {

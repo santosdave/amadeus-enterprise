@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerMultiAvailability
  *
  * @package Amadeus\Client\ResponseHandler\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerMultiAvailability extends StandardResponseHandler
 {

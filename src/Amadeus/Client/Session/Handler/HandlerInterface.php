@@ -32,7 +32,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * Interface for session handlers
  *
  * @package Amadeus\Client\Session\Handler
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 interface HandlerInterface
 {

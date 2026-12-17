@@ -35,7 +35,7 @@ use Amadeus\Client\Struct\Fop\CreateFormOfPayment\MopDescription14;
  * FopGroup
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FopGroup
 {

@@ -33,6 +33,6 @@ use Amadeus\Client;
  * - not yet implemented?
  *
  * @package Amadeus\Client\RequestCreator
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class UnsupportedOptionException extends Client\Exception {}

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct;
  * WsMessageUtility - provides utility functions when constructing web service messages
  *
  * @package Amadeus\Client\Struct
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class WsMessageUtility
 {

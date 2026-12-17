@@ -30,7 +30,8 @@ use Amadeus\Client\Struct\Fop\GroupUsage;
  * GroupUsage14
  *
  * @package Amadeus\Client\Struct\Fop\CreateFormOfPayment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class GroupUsage14 extends GroupUsage
 {

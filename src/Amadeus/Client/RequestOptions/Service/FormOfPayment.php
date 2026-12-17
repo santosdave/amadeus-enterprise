@@ -27,6 +27,6 @@ namespace Amadeus\Client\RequestOptions\Service;
  * FormOfPayment
  *
  * @package Amadeus\Client\RequestOptions\Service
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FormOfPayment extends \Amadeus\Client\RequestOptions\Fare\PricePnr\FormOfPayment {}

@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Address Options
  *
  * @package Amadeus\Client\RequestOptions\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AddressOpt extends LoadParamsFromArray
 {

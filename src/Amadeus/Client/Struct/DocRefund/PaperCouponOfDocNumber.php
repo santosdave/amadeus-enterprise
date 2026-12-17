@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Ticket\RepricePnrWithBookingClass\CouponDetails;
  * PaperCouponOfDocNumber
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PaperCouponOfDocNumber
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Itinerary - connecting segments grouped together.
  *
  * @package Amadeus\Client\RequestOptions\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Itinerary extends LoadParamsFromArray
 {

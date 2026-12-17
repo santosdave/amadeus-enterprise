@@ -30,7 +30,7 @@ use Amadeus\Client\Struct\BaseWsMessage;
  * Class MoveItem
  *
  * @package Amadeus\Client\Struct\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MoveItem extends BaseWsMessage
 {

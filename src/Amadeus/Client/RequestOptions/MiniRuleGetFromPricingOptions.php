@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * MiniRule_GetFromPricing Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class MiniRuleGetFromPricingOptions extends Base
 {

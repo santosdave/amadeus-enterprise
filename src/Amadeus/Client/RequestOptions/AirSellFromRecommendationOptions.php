@@ -27,7 +27,7 @@ namespace Amadeus\Client\RequestOptions;
  * Air_SellFromRecommendation Request options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class AirSellFromRecommendationOptions extends Base
 {

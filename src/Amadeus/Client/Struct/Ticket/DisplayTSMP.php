@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\Ticket\DisplayTSMP\TattooOfTSM;
  * Ticket_DisplayTSMP request structure
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayTSMP extends BaseWsMessage
 {

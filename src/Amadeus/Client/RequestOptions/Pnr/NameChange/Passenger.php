@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Passenger for who the name must be changed, updated or completed
  *
  * @package Amadeus\Client\RequestOptions\Pnr\NameChange
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Passenger extends LoadParamsFromArray
 {

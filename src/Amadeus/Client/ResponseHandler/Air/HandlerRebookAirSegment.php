@@ -31,7 +31,7 @@ use Amadeus\Client\Session\Handler\SendResult;
  * HandlerRebookAirSegment
  *
  * @package Amadeus\Client\ResponseHandler\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerRebookAirSegment extends StandardResponseHandler
 {

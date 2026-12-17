@@ -30,7 +30,7 @@ use Amadeus\Client\LoadParamsFromArray;
  *
  *
  * @package Amadeus\Client\RequestOptions\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ReqSegOptions extends LoadParamsFromArray
 {

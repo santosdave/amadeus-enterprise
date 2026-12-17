@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Fare Family
  *
  * @package Amadeus\Client\RequestOptions\Fare\PricePnr
- * @author  Wycliffe Dev <santosdave86@gmail.com>
+ * @author  Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FareFamily extends LoadParamsFromArray
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * TravellerGroup
  *
  * @package Amadeus\Client\RequestOptions\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TravellerGroup extends LoadParamsFromArray
 {

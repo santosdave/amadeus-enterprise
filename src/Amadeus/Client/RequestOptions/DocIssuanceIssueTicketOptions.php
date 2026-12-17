@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\DocIssuance\CompoundOption;
  * DocIssuanceIssueTicketOptions
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DocIssuanceIssueTicketOptions extends Base
 {

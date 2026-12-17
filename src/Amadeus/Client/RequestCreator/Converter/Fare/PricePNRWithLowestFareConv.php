@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Fare_PricePNRWithLowestFare Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PricePNRWithLowestFareConv extends BaseConverter
 {

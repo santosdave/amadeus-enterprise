@@ -30,7 +30,7 @@ use Amadeus\Client\RequestOptions\Pnr\TravellerGroup as TravellerGroupOptions;
  * TravellerInfo
  *
  * @package Amadeus\Client\Struct\Pnr\AddMultiElements
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TravellerInfo
 {

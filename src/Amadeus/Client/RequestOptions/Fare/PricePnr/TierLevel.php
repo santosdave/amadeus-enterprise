@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * TierLevel
  *
  * @package Amadeus\Client\RequestOptions\Fare\PricePnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TierLevel extends LoadParamsFromArray
 {

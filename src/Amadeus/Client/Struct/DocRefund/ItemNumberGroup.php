@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\WsMessageUtility;
  * ItemNumberGroup
  *
  * @package Amadeus\Client\Struct\DocRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ItemNumberGroup extends WsMessageUtility
 {

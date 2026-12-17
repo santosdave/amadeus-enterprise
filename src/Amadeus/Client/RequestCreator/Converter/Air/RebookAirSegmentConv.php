@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Air_RebookAirSegment Request Converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Air
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RebookAirSegmentConv extends BaseConverter
 {

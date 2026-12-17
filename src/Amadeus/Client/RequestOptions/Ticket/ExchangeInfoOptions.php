@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * ExchangeInfoOptions
  *
  * @package Amadeus\Client\RequestOptions\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ExchangeInfoOptions extends LoadParamsFromArray
 {

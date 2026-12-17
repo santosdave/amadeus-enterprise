@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * ExemptTax
  *
  * @package Amadeus\Client\RequestOptions\Fare\PricePnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ExemptTax extends LoadParamsFromArray
 {

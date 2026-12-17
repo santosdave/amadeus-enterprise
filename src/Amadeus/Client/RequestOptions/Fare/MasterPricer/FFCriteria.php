@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * Fare Family Criteria
  *
  * @package Amadeus\Client\RequestOptions\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class FFCriteria extends LoadParamsFromArray
 {

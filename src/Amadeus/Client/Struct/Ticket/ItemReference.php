@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Ticket;
  * ItemReference
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ItemReference
 {

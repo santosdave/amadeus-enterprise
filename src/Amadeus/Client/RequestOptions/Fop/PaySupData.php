@@ -29,7 +29,7 @@ use Amadeus\Client\LoadParamsFromArray;
  * PaySupData
  *
  * @package Amadeus\Client\RequestOptions\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PaySupData extends LoadParamsFromArray
 {

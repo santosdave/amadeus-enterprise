@@ -31,7 +31,7 @@ use Amadeus\Client\RequestOptions\Queue\SearchCriteriaOpt;
  * Options available for the Queue_List message.
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class QueueListOptions extends Base
 {

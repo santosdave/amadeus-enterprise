@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Fop\DataOrSwitch;
  * PnrSupplementaryData
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PnrSupplementaryData
 {

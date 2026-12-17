@@ -27,6 +27,7 @@ namespace Amadeus\Client\Struct\Fop;
  * CardSupplementaryData
  *
  * @package Amadeus\Client\Struct\Fop
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class CardSupplementaryData {}

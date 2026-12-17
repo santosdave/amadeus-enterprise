@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Queue;
  * SubQueueInfoDetails
  *
  * @package Amadeus\Client\Struct\Queue
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SubQueueInfoDetails
 {

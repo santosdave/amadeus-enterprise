@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * MiniRule_GetFromPricing
  *
  * @package Amadeus\Client\RequestCreator\Converter\MiniRule
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class GetFromPricingConv extends BaseConverter
 {

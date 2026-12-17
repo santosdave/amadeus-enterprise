@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Ticket\RefDetails;
  * PsaInformation
  *
  * @package Amadeus\Client\Struct\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PsaInformation
 {

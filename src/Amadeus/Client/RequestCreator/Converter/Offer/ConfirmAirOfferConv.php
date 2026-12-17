@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Offer_ConfirmAirOffer Request converter
  *
  * @package Amadeus\Client\RequestCreator\Converter\Offer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ConfirmAirOfferConv extends BaseConverter
 {

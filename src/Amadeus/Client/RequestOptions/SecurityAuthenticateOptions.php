@@ -29,7 +29,8 @@ use Amadeus\Client\Params\AuthParams;
  * Security_Authenticate Request Options
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class SecurityAuthenticateOptions extends Base
 {

@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Security;
  * SystemDetails
  *
  * @package Amadeus\Client\Struct\Security
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class SystemDetails
 {

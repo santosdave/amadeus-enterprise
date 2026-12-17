@@ -36,7 +36,7 @@ use Amadeus\Client\Struct\Fare\PricePnr13\PaxSegTstReference;
  * PricingOption
  *
  * @package Amadeus\Client\Struct\Service\IntegratedPricing
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PricingOption
 {

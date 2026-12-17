@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\Fare\MPLocation;
  * ArrivalLocalization
  *
  * @package Amadeus\Client\Struct\Fare\MasterPricer
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class ArrivalLocalization
 {

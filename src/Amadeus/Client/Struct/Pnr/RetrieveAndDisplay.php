@@ -31,7 +31,7 @@ use Amadeus\Client\Struct\Pnr\RetrieveAndDisplay\StatusDetails;
  * Structure class for representing the PNR_RetrieveAndDisplay request message
  *
  * @package Amadeus\Client\Struct\Pnr
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class RetrieveAndDisplay extends BaseWsMessage
 {

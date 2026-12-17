@@ -29,7 +29,7 @@ use Amadeus\Client\RequestOptions\DocIssuanceIssueMiscDocOptions;
  * DocIssuance_IssueMiscellaneousDocuments request structure
  *
  * @package Amadeus\Client\Struct\DocIssuance
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class IssueMiscellaneousDocuments extends DocIssuanceBaseMsg
 {

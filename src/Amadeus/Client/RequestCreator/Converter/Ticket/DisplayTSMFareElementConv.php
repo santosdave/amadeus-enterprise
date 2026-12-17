@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * DisplayTSMFareElementConv
  *
  * @package Amadeus\Client\RequestCreator\Converter\Ticket
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class DisplayTSMFareElementConv extends BaseConverter
 {

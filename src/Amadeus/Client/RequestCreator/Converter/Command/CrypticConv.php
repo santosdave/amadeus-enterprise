@@ -31,7 +31,7 @@ use Amadeus\Client\Struct;
  * Command_Cryptic
  *
  * @package Amadeus\Client\RequestCreator\Converter\Command
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class CrypticConv extends BaseConverter
 {

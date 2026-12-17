@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\HeaderV4\TransactionFlowLink\Consumer;
  * TransactionFlowLink
  *
  * @package Amadeus\Client\Struct\HeaderV4
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TransactionFlowLink
 {

@@ -31,7 +31,8 @@ use Amadeus\Client\RequestOptions\Fare\MPTicketingPriceScheme;
  * For MasterPricer options shared with ATC messages (such as Ticket_CheckEligibility)
  *
  * @package Amadeus\Client\RequestOptions
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
+ * @author Wycliffe Odhiambo <santosdave86@gmail.com>
  */
 class MpBaseOptions extends Base
 {

@@ -29,7 +29,7 @@ use Amadeus\Client\Struct\Fop\PaymentModule;
  * PaymentModule14
  *
  * @package Amadeus\Client\Struct\Fop\CreateFormOfPayment
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PaymentModule14 extends PaymentModule
 {

@@ -12,7 +12,7 @@ namespace Amadeus\Client\Struct\SalesReports\DisplayQueryReport;
  * StatusInformation
  *
  * @package Amadeus\Client\Struct\SalesReports\DisplayQueryReport
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class StatusInformation
 {

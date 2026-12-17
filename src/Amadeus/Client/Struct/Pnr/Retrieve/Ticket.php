@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Pnr\Retrieve;
  * Ticket
  *
  * @package Amadeus\Client\Struct\Pnr\Retrieve
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class Ticket
 {

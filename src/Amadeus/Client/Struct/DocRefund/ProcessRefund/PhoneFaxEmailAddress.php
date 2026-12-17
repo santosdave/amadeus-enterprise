@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\DocRefund\ProcessRefund;
  * PhoneFaxEmailAddress
  *
  * @package Amadeus\Client\Struct\DocRefund\ProcessRefund
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class PhoneFaxEmailAddress
 {

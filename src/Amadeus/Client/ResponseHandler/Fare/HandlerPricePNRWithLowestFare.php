@@ -27,6 +27,6 @@ namespace Amadeus\Client\ResponseHandler\Fare;
  * HandlerPricePNRWithLowestFare
  *
  * @package Amadeus\Client\ResponseHandler\Fare
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class HandlerPricePNRWithLowestFare extends HandlerPricePNRWithBookingClass {}

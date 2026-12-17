@@ -27,7 +27,7 @@ namespace Amadeus\Client\Struct\Fare\PricePnr12;
  * TaxIdentification
  *
  * @package Amadeus\Client\Struct\Fare\PricePnr12
- * @author Wycliffe Dev <santosdave86@gmail.com>
+ * @author Dieter Devlieghere <dermikagh@gmail.com>
  */
 class TaxIdentification
 {
